@@ -13,7 +13,7 @@ The ENTER dataset includes 60 emotional video clips covering four discrete emoti
 |------------------------|----------------------------------------------------------------------------------------------------------|
 | Number of Participants | 50 (gender-balanced, 1:1 ratio)                                                                          |
 | Health Status          | Right-handed; normal hearing and vision; no neurological disorders                                       |
-| EEG Configuration      | 62 electrodes, 1000 Hz sampling rate                                                                     |
+| EEG Configuration      | 64 electrodes, 1000 Hz sampling rate                                                                     |
 | fNIRS Configuration    | 18 optodes (sources + detectors), 11 Hz sampling rate                                                    |
 | Trial Task             | Participants watched an emotional video clip (~80 seconds)                                               |
 | Self-report            | 30-second SAM rating after each video (valence and arousal)                                              |
